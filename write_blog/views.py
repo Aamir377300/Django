@@ -4,20 +4,30 @@ def home1(request):
     return HttpResponse("""
         <h1>Homepage 1</h1>
         <p>This is the first page.</p>
-        <a href='/home2/'>Go to Homepage 2</a>
     """)
 
 def home2(request):
     return HttpResponse("""
         <h1>Homepage 2</h1>
         <p>This is the second page.</p>
-        <a href='/home3/'>Go to Homepage 3</a>
     """)
 
 def home3(request):
     return HttpResponse("""
         <h1>Homepage 3</h1>
         <p>This is the third page.</p>
-        <a href='/home1/'>Go back to Homepage 1</a>
     """)
 
+
+def home(request, homePage):
+    if homePage == "1":
+        return home1(request)     # <-- returning the home1 view
+
+    elif homePage == "2":
+        return home2(request)     # <-- returning the home2 view
+
+    elif homePage == "3":
+        return home3(request)     # <-- returning the home3 view
+
+    else:
+        return HttpResponse("<h1>Invalid Page</h1>")
