@@ -1,17 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Templates</title>
-</head>
-<body>
-    {%  extends "base.html" %}
-    
-    {% block content%}
-    <h1>Welcome to Django</h1>
-    <h2>Hello, Mr {{ name }}!</h2>
-    {% endblock %}
+{% extends "base.html" %}
+{% load static %}
 
-</body>
-</html>
+{% block content %}
+<h2>Welcome to ShopSite!</h2>
+
+<p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit.  
+    Duis aute irure dolor in reprehenderit in voluptate velit esse.  
+    Sed ut perspiciatis unde omnis iste natus error sit voluptatem.
+</p>
+
+<p>
+    Our store offers the best shoes and watches at affordable prices.  
+    Explore our product section to discover amazing deals.
+</p>
+
+{% endblock %}

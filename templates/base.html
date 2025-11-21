@@ -1,15 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Base</title>
+    <title>ShopSite</title>
+    {% load static %} {% comment %} This tell usI want to use the static files system in this template. {% endcomment %}
+    <link rel="stylesheet" href="{% static "styles.css" %}" >
 </head>
-<body bgcolor= "cyan">
+<body>
+    <header>
+        <h1>🛍️ ShopSite</h1>
+        <nav>
+            <a href="/products/">Products</a>
+        </nav>
+    </header>
 
-    {% block content %}
-    
-    {% endblock  %}
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
     
 </body>
 </html>
